@@ -1,9 +1,5 @@
 # Mental-and-Physical-Health-Management
 
-**What it is:** a health app for logging mood, sleep, activity, stress and medication.  
-**Built with:** React Native, Flask REST APIs and MongoDB.  
-**Highlights:** API routes and database schemas for structured health tracking and trend views.
-
 
 ## VitalTrackServer
 
